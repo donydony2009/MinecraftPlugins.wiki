@@ -1,4 +1,4 @@
-Did you ever to remove an item that just breaks your game but everyone already has it? Then this plugin is just perfect for you. This plugin grants you the ability to ban items. 
+Did you ever want to remove an item that just breaks your game but everyone already has it? Then this plugin is just perfect for you. This plugin grants you the ability to ban items. 
 What exactly does it mean that an item is banned?
 The item will disappear when selected in inventory or when you try to pick it up from the ground or when someone tries to consume it. (I made this for the Chorus fruit) This should make most items unusable.
 
