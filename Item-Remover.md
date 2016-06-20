@@ -4,7 +4,7 @@ The item will disappear when selected in inventory or when you try to pick it up
 
 **The current version of the plugin can't do the following**
 - stop someone from placing a banned item
-- ban a specific item. It just bans the base item meaning the name and/or enchants do not matter
+- ban a specific version of the item. It just bans the base item meaning the name and/or enchants do not matter
 ## Commands
 
 - /banitem - bans the item in your hand (it bans the base item. **Meaning if you have a diamond sword with a name and some enchants in your hand it will not ban that specific sword but rather all the diamonds swords**)
