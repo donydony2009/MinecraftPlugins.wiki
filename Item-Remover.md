@@ -2,7 +2,7 @@ Did you ever to remove an item that just breaks your game but everyone already h
 What exactly does it mean that an item is banned?
 The item will disappear when selected in inventory or when you try to pick it up from the ground or when someone tries to consume it. (I made this for the Chorus fruit) This should make most items unusable.
 
-### The current version of the plugin can't do the following
+**The current version of the plugin can't do the following**
 - stop someone from placing a banned item
 - ban a specific item. It just bans the base item meaning the name and/or enchants do not matter
 ## Commands
